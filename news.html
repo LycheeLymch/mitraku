@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News - PT Mitra Karsa Utama</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="logo/png" sizes="32x32" href="assets/index-assets/logo.png">
+    <link rel="icon" type="logo/png" sizes="16x16" href="assets/index-assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/index-assets/logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- Top Bar -->
+  <div class="bg-slate-900 text-slate-100 text-sm">
+    <div class="container mx-auto px-4 py-2 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <span class="hidden sm:inline">Customer Service : info@mitra-ku.com</span>
+        <span class="hidden md:inline"></span>
+      </div>
+      <div class="flex items-center gap-3">
+         <a href="https://www.instagram.com/mkurecruitment/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+          <i class="fab fa-instagram text-red-500"></i>
+        </a>
+       <a href="https://wa.me/02183787463" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+          <i class="fab fa-whatsapp text-red-500"></i> 
+        </a>
+      </div>
+    </div>
+  </div>
+
+ <!-- Header / Nav -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-3" href="home.html">
+        <img src="assets/index-assets/logo.png" alt="Logo" class="w-11 h-11 rounded" />
+        <div class="font-semibold">PT Mitra Karsa Utama</div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="home.html" class="hover:text-sky-600">Home</a>
+        <a href="about.html" class="hover:text-sky-600">About Us</a>
+        <div class="group relative">
+<a href="services.html" class="hover:text-sky-600 flex items-center gap-1">
+    Services
+    <i class="fas fa-chevron-down text-xs mt-0.5 transform transition-transform duration-300 group-hover:rotate-180"></i>
+  </a>
+  <div
+    class="absolute left-0 mt-2 w-56 bg-white border border-slate-200 rounded-xl shadow-lg p-2
+           opacity-0 translate-y-3 invisible
+           group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+           hover:visible hover:opacity-100 hover:translate-y-0
+           transition-all duration-300 ease-in-out
+           group-hover:delay-0 delay-150"
+  >
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="managed-services.html">Managed Services</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="managed-resources.html">Managed Resources</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="hr-services.html">HR Services</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="digital-business.html">Digital Business</a>
+  </div>
+</div>
+
+        <a href="clients.html" class="hover:text-sky-600">Clients</a>
+        <a href="gallery.html" class="hover:text-sky-600">Gallery</a>
+        <a href="news.html" class="hover:text-sky-600">News & Articles</a>
+        <a href="careers.html" class="hover:text-sky-600">Careers</a>
+        <a href="faq.html" class="hover:text-sky-600">FAQ</a>
+        <a href="contact.html" class="hover:text-sky-600">Contact Us</a>
+      </nav>
+      <button id="navBtn" class="md:hidden inline-flex items-center justify-center rounded-xl border px-3 py-2 text-sm">Menu</button>
+    </div>
+    <!-- Mobile nav -->
+    <div id="mobileNav" class="md:hidden hidden border-t border-slate-200">
+      <div class="container mx-auto px-4 py-3 grid grid-cols-2 gap-3 text-sm">
+        <a href="home.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Home</a>
+        <a href="about.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">About Us</a>
+        <a href="managed-services.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Managed Services</a>
+        <a href="managed-resources.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Managed Resources</a>
+        <a href="hr-services.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">HR Services</a>
+        <a href="digital-business.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Digital Business</a>
+        <a href="clients.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Clients</a>
+        <a href="gallery.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Gallery</a>
+        <a href="news.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">News</a>
+        <a href="careers.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Careers</a>
+        <a href="faq.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">FAQ</a>
+        <a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Contact</a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- Hero Section -->
+  <section class="relative">
+    <img src="assets/index-assets/banner-news.jpg" alt="Services Banner" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+      <h1 class="text-white text-5xl font-bold">NEWS & ARTICLES</h1>
+    </div>
+  </section>
+
+<!-- News Section -->
+<section class="w-full bg-white py-16">
+  <div class="container mx-auto px-6 lg:px-20 grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+    <!-- News List -->
+    <div class="lg:col-span-2 space-y-10">
+
+      <!-- News Items (10 dummy) -->
+      <!-- 1 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/index-assets/kenaikan.jpg" alt="News 1" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Selamat Memperingati Jumat Agung</h3>
+          <p class="text-gray-600 mt-2">Selamat Memperingati Jumat Agung bagi yang merayakannya. Semoga damai dan berkatNya selalu menyertai kita semua.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> April 7, 2023</div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/index-assets/puasa.jpg" alt="News 2" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Selamat Menunaikan Ibadah Puasa Ramadhan</h3>
+          <p class="text-gray-600 mt-2">Selamat Menunaikan Ibadah Puasa Ramadhan 1444 H bagi yang menjalankannya. Semoga ramadhan ini memberi kita kebahagiaan dan kedamaian.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Maret 23, 2023</div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/index-assets/nyepi.jpg" alt="News 3" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Selamat Memperingati Hari Raya Nyepi</h3>
+          <p class="text-gray-600 mt-2">Mari kita jaga suasana tenang dan damai di Hari Raya Nyepi tahun ini.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Maret 21, 2023</div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/index-assets/nyepi.jpg" alt="News 4" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Workshop Leadership Training</h3>
+          <p class="text-gray-600 mt-2">Pelatihan kepemimpinan untuk meningkatkan kualitas SDM perusahaan.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Februari 14, 2023</div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/index-assets/nyepi.jpg" alt="News 5" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Seminar Digital Transformation</h3>
+          <p class="text-gray-600 mt-2">Mendorong transformasi digital dalam dunia bisnis modern.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Januari 25, 2023</div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/index-assets/isramiraj.jpg" alt="News 6" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Family Gathering 2023</h3>
+          <p class="text-gray-600 mt-2">Acara kebersamaan untuk mempererat hubungan antar karyawan.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Januari 5, 2023</div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/news/news7.jpg" alt="News 7" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">CSR: Donasi Buku</h3>
+          <p class="text-gray-600 mt-2">Program donasi buku untuk anak-anak sekolah di daerah terpencil.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Desember 18, 2022</div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/news/news8.jpg" alt="News 8" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Peringatan Hari Kemerdekaan</h3>
+          <p class="text-gray-600 mt-2">Perayaan HUT RI ke-77 dengan berbagai lomba dan kegiatan positif.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Agustus 17, 2022</div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/news/news9.jpg" alt="News 9" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Pelatihan IT Support</h3>
+          <p class="text-gray-600 mt-2">Meningkatkan kemampuan teknis karyawan dalam bidang IT Support.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Juli 2, 2022</div>
+        </div>
+      </div>
+
+      <!-- 10 -->
+      <div class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-6">
+        <div class="overflow-hidden rounded-md">
+          <img src="assets/news/news10.jpg" alt="News 10" class="w-full h-56 object-cover">
+        </div>
+        <div>
+          <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">News</span>
+          <h3 class="text-xl font-bold mt-3">Rapat Tahunan 2022</h3>
+          <p class="text-gray-600 mt-2">Pembahasan evaluasi kinerja dan rencana strategis perusahaan.</p>
+          <div class="text-sm text-gray-500 mt-3 flex items-center gap-2"><i class="fas fa-calendar-alt"></i> Juni 15, 2022</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="lg:col-span-1">
+      <div class="sticky top-20 space-y-8">
+
+        <!-- Categories -->
+        <div class="bg-gray-50 border p-6 rounded-lg">
+          <h4 class="font-bold text-lg mb-4">Categories</h4>
+          <ul class="space-y-3 text-gray-700 text-sm">
+            <li class="flex items-center justify-between">
+              <span>News</span> <span>(18)</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Recent Posts -->
+        <div class="bg-gray-50 border p-6 rounded-lg">
+          <h4 class="font-bold text-lg mb-4">Recent Post</h4>
+          <ul class="space-y-3 text-sm text-gray-700">
+            <li><a href="#" class="hover:text-red-600">Selamat Memperingati Jumat Agung</a></li>
+            <li><a href="#" class="hover:text-red-600">Selamat Menunaikan Ibadah Puasa Ramadhan</a></li>
+            <li><a href="#" class="hover:text-red-600">Selamat Memperingati Hari Raya Nyepi</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+
+
+
+
+
+  <!--Footer-->
+  <footer class="bg-[#111] text-gray-300 w-full">
+  <div class="w-full px-12 py-16 grid grid-cols-1 lg:grid-cols-[2fr_1.5fr_1fr] gap-x-20 gap-y-12 mx-auto">
+
+    <!-- About Us -->
+    <div class="flex gap-6">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <img src="assets/index-assets/logo.png" alt="Company Logo" class="h-24 w-auto object-contain">
+      </div>
+      <!-- Description -->
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">About Us</h3>
+        <p class="text-sm leading-relaxed mb-6">
+          <span class="font-semibold text-white">PT Mitra Karsa Utama (MKU)</span> is a Telecommunication 
+          Provider with services across Indonesia. PT MKU, as its Subcon, complies with all requirements.
+        </p>
+        <div class="flex flex-wrap gap-6 pt-3 border-t border-gray-700">
+          <a href="https://www.instagram.com/mitrakarsautama/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+            <i class="fab fa-instagram text-red-500 text-base"></i> mitrakarsautama
+          </a>
+          <a href="https://www.instagram.com/mkurecruitment/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+            <i class="fab fa-instagram text-red-500 text-base"></i> mkurecruitment
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Information -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Contact Information</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="flex items-center gap-3">
+          <i class="fas fa-envelope text-red-500"></i>
+          <span>info@mitra-ku.com</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-phone text-red-500"></i>
+          <span>021-8378 7463</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-phone text-red-500"></i>
+          <span>021-8370 1288</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-fax text-red-500"></i>
+          <span>021-837 96667</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fab fa-whatsapp text-red-500"></i>
+          <span class="font-semibold">0818-0880-0291</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <i class="fas fa-map-marker-alt text-red-500 mt-1"></i>
+          <span>
+            Crown Palace Blok C-5<br>
+            Jl. Prof. Dr. Supomo no.231<br>
+            Menteng Dalam, Jakarta Selatan
+          </span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Links</h3>
+      <ul class="space-y-3 text-sm">
+        <li>
+          <a href="about.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>About Us</span>
+          </a>
+        </li>
+        <li>
+          <a href="services.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Services</span>
+          </a>
+        </li>
+        <li>
+          <a href="careers.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Careers</span>
+          </a>
+        </li>
+        <li>
+          <a href="clients.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Clients</span>
+          </a>
+        </li>
+        <li>
+          <a href="news.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>News & Articles</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="border-t border-gray-700 py-4 text-center text-xs text-gray-400">
+    &copy; 2022 <span class="font-semibold text-white">MITRAKU</span> | All Rights Reserved
+  </div>
+</footer>
+
+
+</body>
+</html>

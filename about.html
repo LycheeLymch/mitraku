@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - PT Mitra Karsa Utama</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="logo/png" sizes="32x32" href="assets/index-assets/logo.png">
+    <link rel="icon" type="logo/png" sizes="16x16" href="assets/index-assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/index-assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Top Bar -->
+  <div class="bg-slate-900 text-slate-100 text-sm">
+    <div class="container mx-auto px-4 py-2 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <span class="hidden sm:inline">Customer Service : info@mitra-ku.com</span>
+        <span class="hidden md:inline"></span>
+      </div>
+      <div class="flex items-center gap-3">
+         <a href="https://www.instagram.com/mkurecruitment/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+          <i class="fab fa-instagram text-red-500"></i>
+        </a>
+       <a href="https://wa.me/02183787463" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+          <i class="fab fa-whatsapp text-red-500"></i> 
+        </a>
+      </div>
+    </div>
+  </div>
+
+ <!-- Header / Nav -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-3" href="home.html">
+        <img src="assets/index-assets/logo.png" alt="Logo" class="w-11 h-11 rounded" />
+        <div class="font-semibold">PT Mitra Karsa Utama</div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="home.html" class="hover:text-sky-600">Home</a>
+        <a href="about.html" class="hover:text-sky-600">About Us</a>
+
+        <div class="group relative">
+  <a href="services.html" class="hover:text-sky-600 flex items-center gap-1">
+    Services
+    <i class="fas fa-chevron-down text-xs mt-0.5 transform transition-transform duration-300 group-hover:rotate-180"></i>
+  </a>
+  <div
+    class="absolute left-0 mt-2 w-56 bg-white border border-slate-200 rounded-xl shadow-lg p-2
+           opacity-0 translate-y-3 invisible
+           group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+           hover:visible hover:opacity-100 hover:translate-y-0
+           transition-all duration-300 ease-in-out
+           group-hover:delay-0 delay-150">
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="managed-services.html">Managed Services</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="managed-resources.html">Managed Resources</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="hr-services.html">HR Services</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="digital-business.html">Digital Business</a>
+  </div>
+</div>
+
+        <a href="clients.html" class="hover:text-sky-600">Clients</a>
+        <a href="gallery.html" class="hover:text-sky-600">Gallery</a>
+        <a href="news.html" class="hover:text-sky-600">News & Articles</a>
+        <a href="careers.html" class="hover:text-sky-600">Careers</a>
+        <a href="faq.html" class="hover:text-sky-600">FAQ</a>
+        <a href="contact.html" class="hover:text-sky-600">Contact Us</a>
+      </nav>
+      <button id="navBtn" class="md:hidden inline-flex items-center justify-center rounded-xl border px-3 py-2 text-sm">Menu</button>
+    </div>
+
+    <!-- Mobile nav -->
+    <div id="mobileNav" class="md:hidden hidden border-t border-slate-200">
+      <div class="container mx-auto px-4 py-3 grid grid-cols-2 gap-3 text-sm">
+        <a href="home.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Home</a>
+        <a href="about.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">About Us</a>
+        <a href="managed-services.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Managed Services</a>
+        <a href="managed-resources.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Managed Resources</a>
+        <a href="hr-services.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">HR Services</a>
+        <a href="digital-business.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Digital Business</a>
+        <a href="clients.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Clients</a>
+        <a href="gallery.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Gallery</a>
+        <a href="news.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">News</a>
+        <a href="careers.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Careers</a>
+        <a href="faq.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">FAQ</a>
+        <a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero About -->
+  <header class="relative">
+    <img src="assets/index-assets/banner-about.jpg" alt="About Banner" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+      <h1 class="text-white text-4xl md:text-5xl font-bold">ABOUT US</h1>
+    </div>
+  </header>
+
+  <!-- Company Profile -->
+  <section class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 items-start px-6 pt-16 pb-0">
+
+    <!-- Left: Image Director -->
+    <div class="relative flex justify-center" data-aos="fade-right">
+      <img src="assets/index-assets/director.png" alt="Director" class="h-[600px] object-contain">
+
+      <!-- Box Nama & Jabatan -->
+      <div class="absolute top-1/2 right-0 -translate-y-1/2 translate-x-1/3 lg:translate-x-1/4" data-aos="fade-left" data-aos-delay="300">
+        <div class="bg-white px-5 py-3 shadow-md hover:shadow-lg hover:shadow-sky-200 rounded-lg max-w-[220px] transition">
+          <h3 class="font-bold text-lg leading-tight">Irene Primiyanti KD</h3>
+          <p class="text-sm text-gray-500">DIRECTOR MKU</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Content -->
+    <div class="lg:pl-8" data-aos="fade-left">
+      <p class="text-red-600 font-bold uppercase tracking-widest">Company Profile</p>
+      <h2 class="text-4xl font-extrabold leading-snug mt-2 mb-6">
+        Best Support and Services<br> to All Our Clients
+      </h2>
+      <p class="bg-white border-l-4 border-red-600 px-5 py-3 font-bold text-gray-800 mb-6">
+        MKU has provide services in wide variety areas from Telecommunications, Banking, Consumer Goods and Services till Building Materials with so many position.
+      </p>
+      <p class="mb-4 leading-relaxed">
+        <span class="font-bold">PT Mitra Karsa Utama (MKU)</span> a Telecommunication Provider with its coverage services all around Indonesia. PT MKU as its Subcon should comply with this requirement. PT MKU coverage services is Nationwide from Sumatera, Kalimantan, Java, Balinusra, Sulawesi to Papua and since then we have become key partner for most Telco Provider Company in Indonesia. We always give our best support and services to all our clients.
+      </p>
+      <p class="leading-relaxed">
+        <span class="font-bold">PT Mitra Karsa Utama (MKU)</span> has provide services in wide variety areas from Telecommunications, Banking, Consumer Goods and Services till Building Materials with so many position such as : SPG/SPB, Canvasser, Brand Activation, Call Center, Sales Representative, Customer Service, Security, Cleaning service till technical position such as IT, Database Oracle, Data Analyst, Technicians, Engineer, Supervisor and Managerial Level.
+      </p>
+    </div>
+  </section>
+
+ <!-- Stats Section -->
+<section class="relative bg-blue-700 text-white py-8 mt-0 overflow-hidden">
+  <!-- Background Pattern -->
+  <div class="absolute inset-0 opacity-10 mix-blend-overlay">
+    <img src="assets/index-assets/pattern-background.jpeg" alt="Pattern" class="w-full h-full object-cover">
+  </div>
+
+  <!-- Content -->
+  <div class="relative container mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+    <div class="hover:bg-blue-600/70 p-5 rounded-lg transition" data-aos="fade-up">
+      <h3 class="text-4xl font-extrabold counter" data-target="112">0</h3>
+      <p class="text-lg">Clients</p>
+    </div>
+    <div class="hover:bg-blue-600/70 p-5 rounded-lg transition" data-aos="fade-up" data-aos-delay="200">
+      <h3 class="text-4xl font-extrabold counter" data-target="1523">0</h3>
+      <p class="text-lg">Talents</p>
+    </div>
+    <div class="hover:bg-blue-600/70 p-5 rounded-lg transition" data-aos="fade-up" data-aos-delay="400">
+      <h3 class="text-4xl font-extrabold counter" data-target="60280">0</h3>
+      <p class="text-lg">Resume Database</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Vision & Mission Section -->
+  <section class="py-16">
+    <div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center px-6">
+      
+      <!-- Left: Images -->
+      <div class="relative">
+        <!-- Big Image -->
+        <img src="assets/index-assets/vision-big.jpg" alt="Vision" 
+             class="rounded-xl shadow-lg w-full object-cover">
+
+        <!-- Small Image -->
+        <img src="assets/index-assets/vision-small.jpg" alt="Mission" 
+             class="absolute bottom-0 right-0 w-1/3 rounded-xl shadow-lg transform translate-x-6 translate-y-6">
+      </div>
+
+      <!-- Right: Vision & Mission -->
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Vision</h2>
+        <p class="text-gray-700 mb-8">
+          To be the best company that provided in “Managed Services” of various field in Indonesia
+        </p>
+
+        <h2 class="text-3xl font-bold mb-4">Mission</h2>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3">
+            <span class="text-red-600 font-bold">•</span>
+            <span>Business partner satisfaction priority</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-red-600 font-bold">•</span>
+            <span>Provide added value for our business partners</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-red-600 font-bold">•</span>
+            <span>Human resources management with high quality service</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-red-600 font-bold">•</span>
+            <span>Use the innovative, efficient and effective standard procedure</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Organizational Structure Section -->
+<section class="py-20 bg-gray-50">
+  <div class="container mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-down">
+      Organizational Structure
+    </h2>
+
+    <div class="flex justify-center">
+      <div class="relative group" data-aos="fade-up" data-aos-duration="1200">
+        <!-- Gambar Struktur -->
+        <img src="assets/index-assets/struktur.png" 
+             alt="Organizational Structure" 
+             class="max-w-full lg:max-w-5xl rounded-2xl shadow-lg transform transition duration-700 group-hover:scale-105 group-hover:shadow-2xl">
+
+        <!-- Efek overlay saat hover -->
+        <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-black/10 opacity-0 group-hover:opacity-100 transition duration-500 rounded-2xl"></div>
+      </div>
+    </div>
+
+    <!-- Caption opsional -->
+    <p class="text-center text-gray-600 mt-6 text-sm md:text-base" data-aos="fade-up" data-aos-delay="300">
+      Visualisasi struktur organisasi PT Mitra Karsa Utama
+    </p>
+  </div>
+</section>
+
+<!-- Tambahkan script AOS sebelum </body> -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: true, // animasi hanya sekali
+    duration: 800, // durasi default animasi
+  });
+</script>
+
+
+<!-- Company Timeline Section -->
+<section class="py-20 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
+  <div class="container mx-auto px-6">
+    <!-- Heading -->
+    <p class="text-red-600 font-bold uppercase tracking-widest text-center">Company Timelines</p>
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-16">Timeline of Achievements</h2>
+
+    <!-- Timeline Wrapper -->
+    <div id="timeline-wrapper" class="relative">
+      <!-- Base Gray Line -->
+      <div id="timeline-base" class="absolute left-1/2 transform -translate-x-1/2 top-0 w-1 bg-gray-200 rounded-full"></div>
+      <!-- Progress Line -->
+      <div id="timeline-line" class="absolute left-1/2 transform -translate-x-1/2 top-0 w-1 bg-gradient-to-b from-red-500 to-blue-600 rounded-full transition-all duration-300" style="height:0;"></div>
+
+      <!-- Timeline Items -->
+      <div class="space-y-32">
+
+        <!-- 2012 -->
+        <div class="relative flex items-center">
+          <div class="w-full md:w-1/2 pr-6 md:pr-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner1.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner2.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner3.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner4.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-red-600 counter" data-target="2974">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-red-600 counter" data-target="23">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-red-500 to-pink-500 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-red-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2012</span>
+          </div>
+        </div>
+
+        <!-- 2013 -->
+        <div class="relative flex items-center justify-end">
+          <div class="w-full md:w-1/2 pl-6 md:pl-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner5.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner6.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner7.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner8.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-blue-600 counter" data-target="2816">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-blue-600 counter" data-target="22">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-blue-600 to-cyan-500 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-blue-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2013</span>
+          </div>
+        </div>
+
+        <!-- 2014 -->
+        <div class="relative flex items-center">
+          <div class="w-full md:w-1/2 pr-6 md:pr-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner9.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner10.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner11.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner12.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-green-600 counter" data-target="3050">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-green-600 counter" data-target="30">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-green-500 to-emerald-600 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-green-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2014</span>
+          </div>
+        </div>
+
+        <!-- 2015 -->
+        <div class="relative flex items-center justify-end">
+          <div class="w-full md:w-1/2 pl-6 md:pl-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner13.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner14.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner15.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner16.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-indigo-600 counter" data-target="3200">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-indigo-600 counter" data-target="34">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-indigo-500 to-purple-600 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-indigo-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2015</span>
+          </div>
+        </div>
+
+        <!-- 2016 -->
+        <div class="relative flex items-center">
+          <div class="w-full md:w-1/2 pr-6 md:pr-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner17.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner18.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner19.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner20.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-pink-600 counter" data-target="3500">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-pink-600 counter" data-target="41">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-pink-500 to-rose-600 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-pink-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2016</span>
+          </div>
+        </div>
+
+        <!-- 2017 -->
+        <div class="relative flex items-center justify-end">
+          <div class="w-full md:w-1/2 pl-6 md:pl-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner21.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner37.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner38.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner39.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-yellow-600 counter" data-target="3770">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-yellow-600 counter" data-target="50">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-yellow-400 to-orange-500 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-yellow-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2017</span>
+          </div>
+        </div>
+
+        <!-- 2018 -->
+        <div class="relative flex items-center">
+          <div class="w-full md:w-1/2 pr-6 md:pr-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner25.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner26.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner27.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner28.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-sky-600 counter" data-target="4000">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-sky-600 counter" data-target="59">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-sky-500 to-cyan-600 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-sky-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2018</span>
+          </div>
+        </div>
+
+        <!-- 2019 -->
+        <div class="relative flex items-center justify-end">
+          <div class="w-full md:w-1/2 pl-6 md:pl-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner29.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner30.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner31.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner32.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-lime-600 counter" data-target="4230">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-lime-600 counter" data-target="65">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-lime-500 to-green-600 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-lime-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2019</span>
+          </div>
+        </div>
+
+        <!-- 2020 -->
+        <div class="relative flex items-center">
+          <div class="w-full md:w-1/2 pr-6 md:pr-12 fade-card opacity-0 translate-y-8">
+            <div class="bg-white/80 border border-gray-200 rounded-2xl shadow-xl p-8 backdrop-blur-md">
+              <div class="grid grid-cols-4 gap-4 mb-6">
+                <img src="assets/partner/partner33.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner34.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner35.png" class="h-12 mx-auto">
+                <img src="assets/partner/partner35.png" class="h-12 mx-auto">
+              </div>
+              <div class="grid grid-cols-2 gap-6 text-center">
+                <div><h3 class="text-4xl font-extrabold text-purple-600 counter" data-target="4500">0</h3><p class="text-sm text-gray-500">Employees</p></div>
+                <div><h3 class="text-4xl font-extrabold text-purple-600 counter" data-target="72">0</h3><p class="text-sm text-gray-500">Projects</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <div class="bg-gradient-to-r from-purple-500 to-fuchsia-600 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg ring-4 ring-purple-200"><i class="fas fa-calendar-alt"></i></div>
+            <span class="mt-2 font-bold">2020</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Timeline & Counter Script -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const wrapper = document.getElementById('timeline-wrapper');
+  const base = document.getElementById('timeline-base');
+  const line = document.getElementById('timeline-line');
+
+  function setBaseHeight() {
+    if (!wrapper || !base) return;
+    base.style.height = wrapper.scrollHeight + 'px';
+  }
+
+  function updateProgress() {
+    if (!wrapper || !line) return;
+    const rect = wrapper.getBoundingClientRect();
+    const windowHeight = window.innerHeight;
+
+    // hitung progress relatif terhadap viewport
+    let progress = windowHeight - rect.top;
+    progress = Math.max(0, Math.min(progress, rect.height));
+    line.style.height = progress + 'px';
+  }
+
+  // counter animation
+  const countersSeen = new WeakSet();
+  function animateCounter(el) {
+    if (!el) return;
+    const target = parseInt(el.getAttribute('data-target')) || 0;
+    const duration = 1200;
+    const start = performance.now();
+    function step(now) {
+      const t = Math.min(1, (now - start) / duration);
+      const ease = 1 - Math.pow(1 - t, 3);
+      el.innerText = Math.floor(ease * target).toLocaleString();
+      if (t < 1) requestAnimationFrame(step);
+      else el.innerText = target.toLocaleString();
+    }
+    requestAnimationFrame(step);
+  }
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const card = entry.target;
+      card.querySelectorAll('.counter').forEach(c => {
+        if (!countersSeen.has(c)) {
+          animateCounter(c);
+          countersSeen.add(c);
+        }
+      });
+      card.classList.remove('opacity-0','translate-y-8');
+      card.classList.add('opacity-100','translate-y-0','transition-all','duration-700');
+      obs.unobserve(card);
+    });
+  }, { threshold: 0.35 });
+
+  document.querySelectorAll('.fade-card').forEach(card => observer.observe(card));
+
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', () => { setBaseHeight(); updateProgress(); });
+  window.addEventListener('load', () => { setBaseHeight(); updateProgress(); });
+
+  setBaseHeight();
+  updateProgress();
+});
+</script>
+
+<!-- Section 5: Certified -->
+<section id="certified-section" class="py-20 bg-white">
+  <div class="container mx-auto px-6">
+    <!-- Heading -->
+    <p class="text-center text-red-600 font-bold uppercase tracking-widest">Certified</p>
+    <h2 class="text-2xl md:text-3xl font-extrabold text-center mb-12">
+      PT Mitra Karsa Utama has been Certified
+    </h2>
+
+    <!-- Certificates Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+      <!-- Certificate 1 -->
+      <div class="flex justify-center fade-item opacity-0 translate-y-6" data-delay="0">
+        <img src="assets/certificates/certificate1.jpg" 
+             alt="ISO 45001:2018 Certificate" 
+             class="rounded-xl shadow-lg hover:scale-105 transition-transform duration-300">
+      </div>
+
+      <!-- Certificate 2 -->
+      <div class="flex justify-center fade-item opacity-0 translate-y-6" data-delay="150">
+        <img src="assets/certificates/certificate2.jpg" 
+             alt="ISO/IEC 27001:2013 Certificate" 
+             class="rounded-xl shadow-lg hover:scale-105 transition-transform duration-300">
+      </div>
+
+      <!-- Certificate 3 -->
+      <div class="flex justify-center fade-item opacity-0 translate-y-6" data-delay="300">
+        <img src="assets/certificates/certificate3.jpg" 
+             alt="ISO 9001:2015 Certificate" 
+             class="rounded-xl shadow-lg hover:scale-105 transition-transform duration-300">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Universal Timeline + Fade-in Script -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const timelineWrapper = document.getElementById('timeline-wrapper');
+  const timelineBase = document.getElementById('timeline-base');
+  const timelineLine = document.getElementById('timeline-line');
+
+  // --- Base line full height ---
+  function setBaseHeight() {
+    if (timelineWrapper && timelineBase) {
+      timelineBase.style.height = timelineWrapper.scrollHeight + 'px';
+    }
+  }
+
+  // --- Red progress line follows scroll ---
+  function updateTimelineProgress() {
+    if (!timelineWrapper || !timelineLine) return;
+
+    const sectionTop = timelineWrapper.offsetTop;
+    const sectionHeight = timelineWrapper.scrollHeight;
+    const viewportMiddle = window.scrollY + window.innerHeight / 2;
+
+    let progress = viewportMiddle - sectionTop;
+    progress = Math.max(0, Math.min(progress, sectionHeight));
+
+    timelineLine.style.height = progress + 'px';
+  }
+
+  // --- Counter animation ---
+  const countersSeen = new WeakSet();
+  function animateCounter(el) {
+    if (!el) return;
+    const target = parseInt(el.getAttribute('data-target')) || 0;
+    const duration = 1200;
+    const startTime = performance.now();
+
+    function step(now) {
+      const t = Math.min(1, (now - startTime) / duration);
+      const ease = 1 - Math.pow(1 - t, 3);
+      const value = Math.floor(ease * target);
+      el.innerText = value.toLocaleString();
+      if (t < 1) requestAnimationFrame(step);
+      else el.innerText = target.toLocaleString();
+    }
+    requestAnimationFrame(step);
+  }
+
+  // --- Fade-in observer (timeline cards & certificates with stagger) ---
+  const fadeObserver = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+
+      // animate counters inside if exist
+      el.querySelectorAll('.counter').forEach(c => {
+        if (!countersSeen.has(c)) {
+          animateCounter(c);
+          countersSeen.add(c);
+        }
+      });
+
+      // stagger delay (default 0)
+      const delay = parseInt(el.getAttribute('data-delay')) || 0;
+      setTimeout(() => {
+        el.classList.remove('opacity-0','translate-y-6','translate-y-8');
+        el.classList.add('opacity-100','translate-y-0','transition-all','duration-700');
+      }, delay);
+
+      obs.unobserve(el);
+    });
+  }, { threshold: 0.35 });
+
+  document.querySelectorAll('.fade-card, .fade-item').forEach(el => fadeObserver.observe(el));
+
+  // --- Init ---
+  function onResizeOrLoad() {
+    setBaseHeight();
+    updateTimelineProgress();
+  }
+
+  window.addEventListener('scroll', updateTimelineProgress, { passive: true });
+  window.addEventListener('resize', onResizeOrLoad);
+  window.addEventListener('load', onResizeOrLoad);
+
+  setBaseHeight();
+  updateTimelineProgress();
+});
+</script>
+
+
+  <!--Footer-->
+  <footer class="bg-[#111] text-gray-300 w-full">
+  <div class="w-full px-12 py-16 grid grid-cols-1 lg:grid-cols-[2fr_1.5fr_1fr] gap-x-20 gap-y-12 mx-auto">
+
+    <!-- About Us -->
+    <div class="flex gap-6">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <img src="assets/index-assets/logo.png" alt="Company Logo" class="h-24 w-auto object-contain">
+      </div>
+      <!-- Description -->
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">About Us</h3>
+        <p class="text-sm leading-relaxed mb-6">
+          <span class="font-semibold text-white">PT Mitra Karsa Utama (MKU)</span> is a Telecommunication 
+          Provider with services across Indonesia. PT MKU, as its Subcon, complies with all requirements.
+        </p>
+        <div class="flex flex-wrap gap-6 pt-3 border-t border-gray-700">
+          <a href="https://www.instagram.com/mitrakarsautama/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+            <i class="fab fa-instagram text-red-500 text-base"></i> mitrakarsautama
+          </a>
+          <a href="https://www.instagram.com/mkurecruitment/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+            <i class="fab fa-instagram text-red-500 text-base"></i> mkurecruitment
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Information -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Contact Information</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="flex items-center gap-3">
+          <i class="fas fa-envelope text-red-500"></i>
+          <span>info@mitra-ku.com</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-phone text-red-500"></i>
+          <span>021-8378 7463</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-phone text-red-500"></i>
+          <span>021-8370 1288</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-fax text-red-500"></i>
+          <span>021-837 96667</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fab fa-whatsapp text-red-500"></i>
+          <span class="font-semibold">0818-0880-0291</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <i class="fas fa-map-marker-alt text-red-500 mt-1"></i>
+          <span>
+            Crown Palace Blok C-5<br>
+            Jl. Prof. Dr. Supomo no.231<br>
+            Menteng Dalam, Jakarta Selatan
+          </span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Links</h3>
+      <ul class="space-y-3 text-sm">
+        <li>
+          <a href="about.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>About Us</span>
+          </a>
+        </li>
+        <li>
+          <a href="services.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Services</span>
+          </a>
+        </li>
+        <li>
+          <a href="careers.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Careers</span>
+          </a>
+        </li>
+        <li>
+          <a href="clients.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Clients</span>
+          </a>
+        </li>
+        <li>
+          <a href="news.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>News & Articles</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="border-t border-gray-700 py-4 text-center text-xs text-gray-400">
+    &copy; 2022 <span class="font-semibold text-white">MITRAKU</span> | All Rights Reserved
+  </div>
+</footer>
+  <!-- Init AOS + Counter -->
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+    // Count Up Effect
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200;
+
+    const animateCounters = () => {
+      counters.forEach(counter => {
+        const updateCount = () => {
+          const target = +counter.getAttribute('data-target');
+          const count = +counter.innerText;
+          const inc = Math.ceil(target / speed);
+
+          if (count < target) {
+            counter.innerText = count + inc;
+            setTimeout(updateCount, 20);
+          } else {
+            counter.innerText = target.toLocaleString();
+          }
+        };
+        updateCount();
+      });
+    };
+
+    // Run when stats section visible
+    const statsSection = document.querySelector("section.bg-blue-700");
+    let started = false;
+    window.addEventListener("scroll", () => {
+      const sectionTop = statsSection.getBoundingClientRect().top;
+      if (sectionTop < window.innerHeight && !started) {
+        animateCounters();
+        started = true;
+      }
+    });
+  </script>
+</body>
+</html>

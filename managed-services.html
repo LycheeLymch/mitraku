@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Managed Services - PT Mitra Karsa Utama</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="logo/png" sizes="32x32" href="assets/index-assets/logo.png">
+    <link rel="icon" type="logo/png" sizes="16x16" href="assets/index-assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/index-assets/logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Top Bar -->
+  <div class="bg-slate-900 text-slate-100 text-sm">
+    <div class="container mx-auto px-4 py-2 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <span class="hidden sm:inline">Customer Service : info@mitra-ku.com</span>
+      </div>
+      <div class="flex items-center gap-3">
+         <a href="https://www.instagram.com/mkurecruitment/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+          <i class="fab fa-instagram text-red-500"></i>
+        </a>
+       <a href="https://wa.me/02183787463" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+          <i class="fab fa-whatsapp text-red-500"></i> 
+        </a>
+      </div>
+    </div>
+  </div>
+
+ <!-- Header / Nav -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-3" href="home.html">
+        <img src="assets/index-assets/logo.png" alt="Logo" class="w-11 h-11 rounded" />
+        <div class="font-semibold">PT Mitra Karsa Utama</div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="home.html" class="hover:text-sky-600">Home</a>
+        <a href="about.html" class="hover:text-sky-600">About Us</a>
+        <div class="group relative">
+          <a href="services.html" class="hover:text-sky-600 flex items-center gap-1">
+            Services
+            <i class="fas fa-chevron-down text-xs mt-0.5 transform transition-transform duration-300 group-hover:rotate-180"></i>
+          </a>
+          <div
+            class="absolute left-0 mt-2 w-56 bg-white border border-slate-200 rounded-xl shadow-lg p-2
+                  opacity-0 translate-y-3 invisible
+                  group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+                  hover:visible hover:opacity-100 hover:translate-y-0
+                  transition-all duration-300 ease-in-out
+                  group-hover:delay-0 delay-150"
+          >
+            <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="managed-services.html">Managed Services</a>
+            <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="managed-resources.html">Managed Resources</a>
+            <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="hr-services.html">HR Services</a>
+            <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="digital-business.html">Digital Business</a>
+          </div>
+        </div>
+        <a href="clients.html" class="hover:text-sky-600">Clients</a>
+        <a href="gallery.html" class="hover:text-sky-600">Gallery</a>
+        <a href="news.html" class="hover:text-sky-600">News & Articles</a>
+        <a href="careers.html" class="hover:text-sky-600">Careers</a>
+        <a href="faq.html" class="hover:text-sky-600">FAQ</a>
+        <a href="contact.html" class="hover:text-sky-600">Contact Us</a>
+      </nav>
+      <button id="navBtn" class="md:hidden inline-flex items-center justify-center rounded-xl border px-3 py-2 text-sm">Menu</button>
+    </div>
+    <!-- Mobile nav -->
+    <div id="mobileNav" class="md:hidden hidden border-t border-slate-200">
+      <div class="container mx-auto px-4 py-3 grid grid-cols-2 gap-3 text-sm">
+        <a href="home.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Home</a>
+        <a href="about.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">About Us</a>
+        <a href="managed-services.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Managed Services</a>
+        <a href="managed-resources.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Managed Resources</a>
+        <a href="hr-services.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">HR Services</a>
+        <a href="digital-business.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Digital Business</a>
+        <a href="clients.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Clients</a>
+        <a href="gallery.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Gallery</a>
+        <a href="news.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">News</a>
+        <a href="careers.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Careers</a>
+        <a href="faq.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">FAQ</a>
+        <a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative">
+    <img src="assets/index-assets/header-services.jpg" alt="Services Banner" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+      <h1 class="text-white text-5xl font-bold">MANAGED SERVICES</h1>
+    </div>
+  </section>
+
+  <!-- Managed Services Content -->
+  <section class="container mx-auto px-8 sm:px-16 lg:px-24 py-20">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Left Image -->
+      <div data-aos="fade-right">
+        <img src="assets/index-assets/managed-services.jpg" 
+            alt="Managed Services" 
+            class="rounded-lg shadow-lg w-full h-auto object-cover">
+      </div>
+
+      <!-- Right Content -->
+      <div data-aos="fade-left">
+        <h2 class="text-3xl font-extrabold text-gray-900 mb-6">MANAGED SERVICES</h2>
+        <p class="text-gray-700 leading-relaxed mb-8">
+          We design and provide comprehensive telecommunication network maintenance services for our clients using the best industry frameworks and skilled resources to ensure maximum telecommunication network performance.
+        </p>
+
+        <!-- Services List -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-8 text-gray-700">
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Operation & Maintenance Services Site (CME & TE) & Fiber optic</div>
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Community Issue</div>
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Preventive Maintenance</div>
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Rectification</div>
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Corrective Maintenance</div>
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Power Management</div>
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Change Request</div>
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Helpdesk Management</div>
+          <div class="flex items-start gap-2"><span class="text-red-600 text-lg">▸</span>Spare part Management</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Site (TE & CME) -->
+<section class="w-full bg-white py-20 mb-20">
+  <div class="container mx-auto px-8 sm:px-16 lg:px-24 text-center">
+    
+    <!-- Title -->
+    <div class="mb-12">
+      <p class="text-red-600 font-semibold uppercase tracking-wide">Managed Services</p>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">SITE (TE & CME)</h2>
+    </div>
+
+    <!-- Peta -->
+    <div class="flex justify-center mb-12">
+      <img src="assets/index-assets/te-cme.png" alt="Peta Indonesia" class="max-w-4xl w-full object-contain">
+    </div>
+
+    <!-- Stats -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+
+  <!-- Sulawesi -->
+  <div class="flex flex-col items-center bg-gray-50 shadow-md p-8 
+              hover:shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
+    <!-- Nomor + Title -->
+    <div class="flex items-center gap-3 mb-6">
+      <span class="bg-blue-600 text-white font-bold text-lg px-4 py-2">1</span>
+      <h3 class="text-2xl font-extrabold">Sulawesi</h3>
+    </div>
+
+    <!-- Stats -->
+    <div class="flex gap-12">
+      <!-- Team -->
+      <div class="flex flex-col items-center">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-hard-hat text-3xl"></i>
+          <p class="text-blue-600 text-3xl font-bold counter" data-target="106">0</p>
+        </div>
+        <p class="text-base mt-2 text-center">Team</p>
+      </div>
+
+      <!-- Site -->
+      <div class="flex flex-col items-center">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-tower-broadcast text-3xl"></i>
+          <p class="text-blue-600 text-3xl font-bold counter" data-target="4194">0</p>
+        </div>
+        <p class="text-base mt-2 text-center">Site</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Central Java -->
+  <div class="flex flex-col items-center bg-gray-50 shadow-md p-8 
+              hover:shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
+    <div class="flex items-center gap-3 mb-6">
+      <span class="bg-blue-600 text-white font-bold text-lg px-4 py-2">2</span>
+      <h3 class="text-2xl font-extrabold">Central Java</h3>
+    </div>
+    <div class="flex gap-12">
+      <div class="flex flex-col items-center">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-hard-hat text-3xl"></i>
+          <p class="text-blue-600 text-3xl font-bold counter" data-target="130">0</p>
+        </div>
+        <p class="text-base mt-2 text-center">Team</p>
+      </div>
+      <div class="flex flex-col items-center">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-tower-broadcast text-3xl"></i>
+          <p class="text-blue-600 text-3xl font-bold counter" data-target="9603">0</p>
+        </div>
+        <p class="text-base mt-2 text-center">Site</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bali Nusra -->
+  <div class="flex flex-col items-center bg-gray-50 shadow-md p-8 
+              hover:shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
+    <div class="flex items-center gap-3 mb-6">
+      <span class="bg-blue-600 text-white font-bold text-lg px-4 py-2">3</span>
+      <h3 class="text-2xl font-extrabold">Bali Nusra</h3>
+    </div>
+    <div class="flex gap-12">
+      <div class="flex flex-col items-center">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-hard-hat text-3xl"></i>
+          <p class="text-blue-600 text-3xl font-bold counter" data-target="176">0</p>
+        </div>
+        <p class="text-base mt-2 text-center">Team</p>
+      </div>
+      <div class="flex flex-col items-center">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-tower-broadcast text-3xl"></i>
+          <p class="text-blue-600 text-3xl font-bold counter" data-target="4389">0</p>
+        </div>
+        <p class="text-base mt-2 text-center">Site</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- Fiber Optic -->
+<section class="w-full bg-white py-20 mb-20">
+  <div class="container mx-auto px-8 sm:px-16 lg:px-24 text-center">
+    
+    <!-- Title -->
+    <div class="mb-12">
+      <p class="text-red-600 font-semibold uppercase tracking-wide">Managed Services</p>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">FIBER OPTIC</h2>
+    </div>
+
+    <!-- Peta -->
+    <div class="flex justify-center mb-12">
+      <img src="assets/index-assets/fiber-optic.jpg" alt="Peta Indonesia" class="max-w-4xl w-full object-contain">
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+
+      <!-- Card 1 -->
+      <div class="flex flex-col items-center bg-gray-50 shadow-md p-8 
+                  hover:shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="bg-blue-600 text-white font-bold text-lg px-4 py-2">1</span>
+          <h3 class="text-2xl font-extrabold">Sulawesi</h3>
+        </div>
+        <div class="flex gap-12">
+          <div class="flex flex-col items-center space-y-2">
+            <div class="flex items-center gap-3">
+              <i class="fas fa-hard-hat text-3xl"></i>
+              <p class="text-blue-600 text-3xl font-bold counter" data-target="20">0</p>
+            </div>
+            <p class="text-base text-center">Team</p>
+          </div>
+          <div class="flex flex-col items-center space-y-2">
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-network-wired text-3xl"></i>
+              <p class="text-blue-600 text-3xl font-bold counter" data-target="3057">0</p>
+            </div>
+            <p class="text-base text-center">Km</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="flex flex-col items-center bg-gray-50 shadow-md p-8 
+                  hover:shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="bg-blue-600 text-white font-bold text-lg px-4 py-2">2</span>
+          <h3 class="text-2xl font-extrabold">Central Java</h3>
+        </div>
+        <div class="flex gap-12">
+          <div class="flex flex-col items-center space-y-2">
+            <div class="flex items-center gap-3">
+              <i class="fas fa-hard-hat text-3xl"></i>
+              <p class="text-blue-600 text-3xl font-bold counter" data-target="26">0</p>
+            </div>
+            <p class="text-base text-center">Team</p>
+          </div>
+          <div class="flex flex-col items-center space-y-2">
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-network-wired text-3xl"></i>
+              <p class="text-blue-600 text-3xl font-bold counter" data-target="5032">0</p>
+            </div>
+            <p class="text-base text-center">Km</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="flex flex-col items-center bg-gray-50 shadow-md p-8 
+                  hover:shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="bg-blue-600 text-white font-bold text-lg px-4 py-2">3</span>
+          <h3 class="text-2xl font-extrabold">Bali Nusra</h3>
+        </div>
+        <div class="flex gap-12">
+          <div class="flex flex-col items-center space-y-2">
+            <div class="flex items-center gap-3">
+              <i class="fas fa-hard-hat text-3xl"></i>
+              <p class="text-blue-600 text-3xl font-bold counter" data-target="26">0</p>
+            </div>
+            <p class="text-base text-center">Team</p>
+          </div>
+          <div class="flex flex-col items-center space-y-2">
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-network-wired text-3xl"></i>
+              <p class="text-blue-600 text-3xl font-bold counter" data-target="2792">0</p>
+            </div>
+            <p class="text-base text-center">Site</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="flex flex-col items-center bg-gray-50 shadow-md p-8 
+                  hover:shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="bg-blue-600 text-white font-bold text-lg px-4 py-2">4</span>
+          <h3 class="text-2xl font-extrabold">East Kalimantan</h3>
+        </div>
+        <div class="flex gap-12">
+          <div class="flex flex-col items-center space-y-2">
+            <div class="flex items-center gap-3">
+              <i class="fas fa-hard-hat text-3xl"></i>
+              <p class="text-blue-600 text-3xl font-bold counter" data-target="3">0</p>
+            </div>
+            <p class="text-base text-center">Team</p>
+          </div>
+          <div class="flex flex-col items-center space-y-2">
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-network-wired text-3xl"></i>
+              <p class="text-blue-600 text-3xl font-bold counter" data-target="175">0</p>
+            </div>
+            <p class="text-base text-center">Km</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- CountUp JS -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const counters = document.querySelectorAll(".counter");
+    const speed = 200; 
+
+    counters.forEach(counter => {
+      const updateCount = () => {
+        const target = +counter.getAttribute("data-target");
+        const count = +counter.innerText.replace(/,/g, "");
+        const increment = Math.ceil(target / speed);
+
+        if (count < target) {
+          counter.innerText = (count + increment).toLocaleString();
+          setTimeout(updateCount, 40);
+        } else {
+          counter.innerText = target.toLocaleString();
+        }
+      };
+      updateCount();
+    });
+  });
+</script>
+
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+  <script>
+    // Mobile nav toggle
+    document.getElementById("navBtn").addEventListener("click", () => {
+      const nav = document.getElementById("mobileNav");
+      nav.classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>

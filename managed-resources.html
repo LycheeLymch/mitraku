@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Managed Resources - PT Mitra Karsa Utama</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="logo/png" sizes="32x32" href="assets/index-assets/logo.png">
+    <link rel="icon" type="logo/png" sizes="16x16" href="assets/index-assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/index-assets/logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Top Bar -->
+  <div class="bg-slate-900 text-slate-100 text-sm">
+    <div class="container mx-auto px-4 py-2 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <span class="hidden sm:inline">Customer Service : info@mitra-ku.com</span>
+        <span class="hidden md:inline"></span>
+      </div>
+      <div class="flex items-center gap-3">
+         <a href="https://www.instagram.com/mkurecruitment/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+          <i class="fab fa-instagram text-red-500"></i>
+        </a>
+       <a href="https://wa.me/02183787463" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+          <i class="fab fa-whatsapp text-red-500"></i> 
+        </a>
+      </div>
+    </div>
+  </div>
+
+ <!-- Header / Nav -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-3" href="home.html">
+        <img src="assets/index-assets/logo.png" alt="Logo" class="w-11 h-11 rounded" />
+        <div class="font-semibold">PT Mitra Karsa Utama</div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="home.html" class="hover:text-sky-600">Home</a>
+        <a href="about.html" class="hover:text-sky-600">About Us</a>
+        <div class="group relative">
+  <a href="services.html" class="hover:text-sky-600 flex items-center gap-1">
+    Services
+    <i class="fas fa-chevron-down text-xs mt-0.5 transform transition-transform duration-300 group-hover:rotate-180"></i>
+  </a>
+  <div
+    class="absolute left-0 mt-2 w-56 bg-white border border-slate-200 rounded-xl shadow-lg p-2
+           opacity-0 translate-y-3 invisible
+           group-hover:visible group-hover:opacity-100 group-hover:translate-y-0
+           hover:visible hover:opacity-100 hover:translate-y-0
+           transition-all duration-300 ease-in-out
+           group-hover:delay-0 delay-150"
+  >
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="managed-services.html">Managed Services</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="managed-resources.html">Managed Resources</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="hr-services.html">HR Services</a>
+    <a class="block px-3 py-2 rounded-lg hover:bg-slate-100" href="digital-business.html">Digital Business</a>
+  </div>
+</div>
+
+        <a href="clients.html" class="hover:text-sky-600">Clients</a>
+        <a href="gallery.html" class="hover:text-sky-600">Gallery</a>
+        <a href="news.html" class="hover:text-sky-600">News & Articles</a>
+        <a href="careers.html" class="hover:text-sky-600">Careers</a>
+        <a href="faq.html" class="hover:text-sky-600">FAQ</a>
+        <a href="contact.html" class="hover:text-sky-600">Contact Us</a>
+      </nav>
+      <button id="navBtn" class="md:hidden inline-flex items-center justify-center rounded-xl border px-3 py-2 text-sm">Menu</button>
+    </div>
+    <!-- Mobile nav -->
+    <div id="mobileNav" class="md:hidden hidden border-t border-slate-200">
+      <div class="container mx-auto px-4 py-3 grid grid-cols-2 gap-3 text-sm">
+        <a href="home.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Home</a>
+        <a href="about.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">About Us</a>
+        <a href="managed-services.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Managed Services</a>
+        <a href="managed-resources.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Managed Resources</a>
+        <a href="hr-services.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">HR Services</a>
+        <a href="digital-business.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Digital Business</a>
+        <a href="clients.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Clients</a>
+        <a href="gallery.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Gallery</a>
+        <a href="news.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">News</a>
+        <a href="careers.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Careers</a>
+        <a href="faq.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">FAQ</a>
+        <a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">Contact</a>
+      </div>
+    </div>
+  </header>
+
+<!-- Hero Section -->
+  <section class="relative">
+    <img src="assets/index-assets/banner-managed-resources.jpg" alt="Services Banner" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+      <h1 class="text-white text-5xl font-bold">MANAGED RESOURCES</h1>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="container mx-auto px-8 sm:px-16 lg:px-24 py-20">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Left Image -->
+      <div data-aos="fade-right">
+        <img src="assets/index-assets/managed-resources.jpg" alt="Managed Resources" class="rounded-lg shadow-lg w-full h-auto object-cover">
+      </div>
+
+      <!-- Right Content -->
+      <div data-aos="fade-left">
+        <h2 class="text-3xl font-extrabold text-gray-900 mb-6">Managed Resources</h2>
+        <p class="text-gray-700 leading-relaxed mb-8">
+          We have reliable and professional resources that can help with your complexities in managing resources. By using our services, we will change and manage your organization better and improve work efficiency with professional resources.
+        </p>
+        <p class="text-gray-700 leading-relaxed mb-8">
+          We do the recruitment, contracts, payroll, insurance, and taxes which comply with the local policies. MKU will be your managed resources partner to plan the talent pipeline, costing & budget, and timeline so you as the client can focus on your core business.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-8 text-gray-700">
+          <div class="flex items-start gap-2"><span class="text-red-600">▸</span>Resources Supply ex Engineer, NOC, SITAC, Manager, Security Admin.</div>
+          <div class="flex items-start gap-2"><span class="text-red-600">▸</span>Vehicle Rent supply (car & motorcycle)</div>
+          <div class="flex items-start gap-2"><span class="text-red-600">▸</span>Tools support Supply, ex basic tool CME, laptop, Measurement Tools, Optical Tools, Safety Tools</div>
+          <div class="flex items-start gap-2"><span class="text-red-600">▸</span>Payment Agent for Site Guard</div>
+          <div class="flex items-start gap-2"><span class="text-red-600">▸</span>Completeness of Resources</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Managed Resources -->
+<section class="w-full bg-white py-20">
+  <div class="container mx-auto px-8 sm:px-16 lg:px-24 text-center">
+
+    <!-- Title -->
+    <div class="mb-12">
+      <p class="text-red-600 font-semibold uppercase tracking-wide">Managed Services</p>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">MANAGED RESOURCES</h2>
+    </div>
+
+    <!-- Grid Card -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+      <!-- Card -->
+      <div class="bg-white shadow-md rounded-lg p-6 flex flex-col items-center hover:shadow-xl transition">
+        <img src="assets/index-assets/huawei.jpg" alt="Huawei" class="h-24 mb-6 object-contain reflection">
+        <h3 class="font-bold text-lg mb-2">Employees &amp; Tools Supply Services</h3>
+        <p class="text-gray-600 text-sm">Field Engineer, Office Staff, management Staff, Security</p>
+      </div>
+
+      <div class="bg-white shadow-md rounded-lg p-6 flex flex-col items-center hover:shadow-xl transition">
+        <img src="assets/index-assets/balitower.png" alt="Bali Tower" class="h-24 mb-6 object-contain reflection">
+        <h3 class="font-bold text-lg mb-2">Employees &amp; Tools Supply Services</h3>
+        <p class="text-gray-600 text-sm">Field Engineer, Office Staff</p>
+      </div>
+
+      <div class="bg-white shadow-md rounded-lg p-6 flex flex-col items-center hover:shadow-xl transition">
+        <img src="assets/index-assets/fiberhome.jpg" alt="FiberHome" class="h-24 mb-6 object-contain reflection">
+        <h3 class="font-bold text-lg mb-2">Employees &amp; Tools Supply Services</h3>
+        <p class="text-gray-600 text-sm">Field Engineer, Office Staff, management Staff</p>
+      </div>
+
+      <div class="bg-white shadow-md rounded-lg p-6 flex flex-col items-center hover:shadow-xl transition">
+        <img src="assets/index-assets/xl.jpg" alt="XL" class="h-24 mb-6 object-contain reflection">
+        <h3 class="font-bold text-lg mb-2">Employees &amp; Tools Supply Services</h3>
+        <p class="text-gray-600 text-sm">Field Engineer, Office Staff, management Staff</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CSS tambahan -->
+<style>
+  .reflection {
+    position: relative;
+  }
+
+  .reflection::after {
+    content: "";
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: inherit;
+    transform: scaleY(-1);
+    opacity: 0.2;
+    mask-image: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+    -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  }
+</style>
+
+
+  <!--Footer-->
+  <footer class="bg-[#111] text-gray-300 w-full">
+  <div class="w-full px-12 py-16 grid grid-cols-1 lg:grid-cols-[2fr_1.5fr_1fr] gap-x-20 gap-y-12 mx-auto">
+
+    <!-- About Us -->
+    <div class="flex gap-6">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <img src="assets/index-assets/logo.png" alt="Company Logo" class="h-24 w-auto object-contain">
+      </div>
+      <!-- Description -->
+      <div>
+        <h3 class="text-lg font-semibold text-white mb-4">About Us</h3>
+        <p class="text-sm leading-relaxed mb-6">
+          <span class="font-semibold text-white">PT Mitra Karsa Utama (MKU)</span> is a Telecommunication 
+          Provider with services across Indonesia. PT MKU, as its Subcon, complies with all requirements.
+        </p>
+        <div class="flex flex-wrap gap-6 pt-3 border-t border-gray-700">
+          <a href="https://www.instagram.com/mitrakarsautama/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+            <i class="fab fa-instagram text-red-500 text-base"></i> mitrakarsautama
+          </a>
+          <a href="https://www.instagram.com/mkurecruitment/?hl=en" class="flex items-center gap-2 text-sm hover:text-red-500 transition">
+            <i class="fab fa-instagram text-red-500 text-base"></i> mkurecruitment
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Information -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Contact Information</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="flex items-center gap-3">
+          <i class="fas fa-envelope text-red-500"></i>
+          <span>info@mitra-ku.com</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-phone text-red-500"></i>
+          <span>021-8378 7463</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-phone text-red-500"></i>
+          <span>021-8370 1288</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fas fa-fax text-red-500"></i>
+          <span>021-837 96667</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <i class="fab fa-whatsapp text-red-500"></i>
+          <span class="font-semibold">0818-0880-0291</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <i class="fas fa-map-marker-alt text-red-500 mt-1"></i>
+          <span>
+            Crown Palace Blok C-5<br>
+            Jl. Prof. Dr. Supomo no.231<br>
+            Menteng Dalam, Jakarta Selatan
+          </span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Links</h3>
+      <ul class="space-y-3 text-sm">
+        <li>
+          <a href="about.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>About Us</span>
+          </a>
+        </li>
+        <li>
+          <a href="services.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Services</span>
+          </a>
+        </li>
+        <li>
+          <a href="careers.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Careers</span>
+          </a>
+        </li>
+        <li>
+          <a href="clients.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>Clients</span>
+          </a>
+        </li>
+        <li>
+          <a href="news.html" class="flex items-center gap-2 hover:text-red-500 transition">
+            <i class="fas fa-caret-right text-red-500"></i> <span>News & Articles</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="border-t border-gray-700 py-4 text-center text-xs text-gray-400">
+    &copy; 2022 <span class="font-semibold text-white">MITRAKU</span> | All Rights Reserved
+  </div>
+</footer>
+</body>
+</html>
