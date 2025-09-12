@@ -1,0 +1,57 @@
+/* CSS untuk form pelamar */
+#applicantForm {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(67, 97, 238, 0.15);
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+#applicantForm .form-label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+#applicantForm .form-control,
+#applicantForm .form-select {
+    border-radius: 8px;
+    border: 1.5px solid #ced4da;
+    transition: border-color 0.3s ease;
+}
+
+#applicantForm .form-control:focus,
+#applicantForm .form-select:focus {
+    border-color: #4361ee;
+    box-shadow: 0 0 8px rgba(67, 97, 238, 0.3);
+}
+
+#applicantForm button[type="submit"] {
+    background-color: #4361ee;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+#applicantForm button[type="submit"]:hover {
+    background-color: #3f37c9;
+    box-shadow: 0 4px 15px rgba(63, 55, 201, 0.4);
+}
+
+/* Label untuk menampilkan nama file yang diupload */
+#resumeLabel {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.9rem;
+    color: #555;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    #applicantForm {
+        padding: 20px 15px;
+    }
+}
